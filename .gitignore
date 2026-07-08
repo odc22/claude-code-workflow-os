@@ -1,0 +1,27 @@
+# This repository is docs-only, but these guards ship anyway so forks stay safe.
+
+# Secrets — never commit
+.env
+.env.*
+*.pem
+*.p12
+*.key
+*.mobileprovision
+*_rsa
+*_ed25519
+*.keychain
+
+# OS / editor debris
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Local tooling / agent scratch
+.claude/settings.local.json
+.claude-flow/
+.playwright-mcp/
+
+# Logs
+*.log
